@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "ident": "horizonmods/achievements",
+  "title": "Achievements",
+  "rev": "0.1.0",
+  "blurb": "Records the achievements you earn in the game and in other mods. By HorizonMods.",
+  "credits": [{ "who": "HorizonMods", "role": "author" }],
+  "licence": "MIT",
+  "class": "plugin",
+  "topics": ["tools"],
+  "target": { "game": "horizon", "builds": ["1.0.2.1"] },
+  "place": [{ "src": "hz_achievements.dll", "dest": "game:/horizon/plugins/horizonmods/achievements/hz_achievements.dll" }],
+  "entry": [{ "file": "hz_achievements.dll", "kind": "pulse" }],
+  "source": {
+    "repo": "https://github.com/Mod-Launcher-Horizon/hz-achievements-mod",
+    "commit": "8b582a16fbdf85239d77fca03b8b5696bec3facb",
+    "build": {
+      "toolchain": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+      "command": "cargo build --release --locked",
+      "reproducible": true,
+      "outputs": [{ "file": "hz_achievements.dll", "sha256": "1206de7ca1637671e3291817e7a66fe9da890e64c1771e3b69cf73d59e45d03b" }]
+    }
+  },
+  "permissions": ["memory.read"],
+  "features": { "menu": false, "network": false },
+  "requires": { "os": ["windows"] }
+}
