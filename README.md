@@ -2,7 +2,7 @@
 
 A plugin for game build 1.0.2.1 on Windows. It records the game's own 55 achievements and the ones other mods add.
 
-- It only reads the game's memory. It changes nothing in the game and unlocks nothing on an Xbox or Rockstar account.
+- It only reads the game's memory. It changes nothing in the game and unlocks nothing on your game account.
 - It sends nothing anywhere.
 - In another game build it reads nothing from the game. Other mods can still report their achievements.
 
