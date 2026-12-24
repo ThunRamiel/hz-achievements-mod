@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "ident": "ramiel/achievements",
+  "title": "Achievements",
+  "rev": "0.1.0",
+  "blurb": "Records the achievements you earn in the game and in other mods. By Ramiel.",
+  "credits": [
+    {
+      "who": "Ramiel",
+      "role": "author"
+    }
+  ],
+  "licence": "MIT",
+  "class": "plugin",
+  "topics": [
+    "tools"
+  ],
+  "target": {
+    "game": "horizon",
+    "builds": [
+      "1.0.2.1"
+    ]
+  },
+  "place": [
+    {
+      "src": "hz_achievements.dll",
+      "dest": "game:/horizon/plugins/ramiel/achievements/hz_achievements.dll"
+    }
+  ],
+  "entry": [
+    {
+      "file": "hz_achievements.dll",
+      "kind": "pulse"
+    }
+  ],
+  "source": {
+    "repo": "https://github.com/ThunRamiel/hz-achievements-mod",
+    "commit": "3ef434108d8e67413018eb9c90c463f8c4fbe580",
+    "build": {
+      "toolchain": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+      "command": "cargo build --release --locked",
+      "reproducible": true,
+      "outputs": [
+        {
+          "file": "hz_achievements.dll",
+          "sha256": "1206de7ca1637671e3291817e7a66fe9da890e64c1771e3b69cf73d59e45d03b"
+        }
+      ]
+    }
+  },
+  "permissions": [
+    "memory.read"
+  ],
+  "features": {
+    "menu": false,
+    "network": false
+  },
+  "requires": {
+    "os": [
+      "windows"
+    ]
+  }
+}
